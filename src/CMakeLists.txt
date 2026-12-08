@@ -1,6 +1,6 @@
 # Create the executable from your source files
 add_executable(day7
-    main.cpp
+    day7.cpp
 )
 
 # Tell the compiler where to find headers in the root include/ folder
